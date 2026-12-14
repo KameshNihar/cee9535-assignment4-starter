@@ -1,0 +1,11 @@
+TASK 1(c) RETRIEVAL VALIDATION
+
+Expected Gregorian days: 2192 
+Daymet returned rows   : 2190 
+Difference             : 2 
+
+Daymet units : mm/day
+ECCC units   : mm
+
+Check date   : 2018-06-01
+Daymet precipitation: 0 mm/day
