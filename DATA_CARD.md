@@ -18,7 +18,7 @@
 ## Observed series used for the comparison
 | Field | Entry |
 |---|---|
-| Station or gauge identifier and name | 6144478 London CS (London, Ontario) |
+| Station or gauge identifier and name | 1108446 Vancouver Harbor (London, Ontario) |
 | Provider and licence | ECCC Engineering Climate Datasets, IDF v3.20 (2021), Table 1, annual maximum 24-hour rainfall; Open Government Licence – Canada |
 | Period and completeness | 1943 to 2017; 2002 missing; 37 years common with the gridded series (1980 to 2017) |
 | Distance and elevation difference from the gridded point or basin | about 25 km south-west of the basin; station 278 m, basin 280 to 400 m |
