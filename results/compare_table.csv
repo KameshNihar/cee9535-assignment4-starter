@@ -1,0 +1,11 @@
+"Statistic","Value"
+"Number of eligible years",10
+"Number of paired daily records",3604
+"Mean ECCC Tmax (degrees C)",14.9773029966704
+"Mean Daymet Tmax (degrees C)",14.8687985571587
+"Mean bias: Daymet minus ECCC (degrees C)",-0.108504439511654
+"Year-block bootstrap 95% CI lower (degrees C)",-0.15100319593203
+"Year-block bootstrap 95% CI upper (degrees C)",-0.0624635350917247
+"Pearson correlation",0.993938187374898
+"Spearman correlation",0.994652209845112
+"RMSE (degrees C)",0.768522173950431

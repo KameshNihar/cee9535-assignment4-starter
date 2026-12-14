@@ -1,0 +1,3 @@
+"Dataset","Identifier_or_location","Station_name","Latitude","Longitude","Elevation_m","Distance_between_locations_km","Metadata_coordinate_check"
+"ECCC climate-daily station","Climate ID 1108446",NA,NA,NA,NA,NA,FALSE
+"Daymet V4 R1 query point","Requested point 49.295353, -123.121869",NA,49.295353,-123.121869,NA,NA,TRUE

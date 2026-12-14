@@ -1,0 +1,3 @@
+"Dataset","Records","Expected_records","Missing_Tmax","Minimum_Tmax_C","Maximum_Tmax_C","Plausible_range"
+"Daymet V4 R1",3650,3650,0,-7.12,35.97,TRUE
+"ECCC climate-daily",3653,3653,46,-5.4,33.8,TRUE
