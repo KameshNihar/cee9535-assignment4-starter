@@ -1,0 +1,2 @@
+{"file":"daymet_49.295_-123.122_2015_2024.csv","sha256":"a981f275da0a58748e8798e543da83a616556868df0cd922d3c2c526c951f5f8","algorithm":"SHA-256","retrieval_date":"2026-12-14 13:15:41","source":"Daymet V4 R1 single-pixel API"}
+{"file":"eccc_climate_daily_1108446_2015_2024.csv","sha256":"59f30c4d0bb75cc16ffb3d860d118f5594865aee70c7f05b1a2cc5095b6ca785","algorithm":"SHA-256","retrieval_date":"2026-12-14 13:15:41","source":"ECCC GeoMet climate-daily API"}
